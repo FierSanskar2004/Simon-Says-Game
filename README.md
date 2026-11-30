@@ -17,7 +17,7 @@ Special thanks to [Angela Yu](https://github.com/angelabauer) for her course, wh
 
 After GitHub Pages is enabled and the workflow runs, the demo is available at:
 
-`https://<github-username>.github.io/<repository-name>/`
+`https://fiersanskar2004.github.io/Simon-Says-Game/`
 
 The workflow uploads `src/` and copies `Media/` into `src/Media/`, matching the image, font, and audio paths used by the game.
 
