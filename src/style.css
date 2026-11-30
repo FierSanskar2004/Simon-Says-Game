@@ -1,0 +1,67 @@
+@font-face {
+  font-family: 'Oswald';
+  /* Use '../Media/...' if this CSS file is inside a subfolder like /css/ */
+  src: url('./Media/Oswald/Oswald-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+body{
+    background-color: #5a5e62;
+    color: white;
+}
+
+#header {
+  font-family: 'Oswald', sans-serif;
+}
+
+.game {
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  grid-template-columns: 1fr 1fr;
+}
+
+.game * {
+  border: 3px solid rgb(255, 255, 255);
+  border-radius: 20px;
+  box-sizing: border-box;
+  height: 30vh;
+  margin-right: 2px;
+  margin-bottom: 2px;
+}
+
+#top-left{
+    background-color: crimson;
+    color: crimson;
+}
+
+#top-right{
+    background-color: rgb(20, 63, 220);
+    color: rgb(20, 63, 220);
+}
+
+#bottom-left{
+    background-color: purple;
+    color: purple;
+}
+
+#bottom-right{
+    background-color: salmon;
+    color: salmon;
+}
+
+#head{
+  border: 1px solid #123098
+}
+
+#top-left.glow,
+#top-right.glow,
+#bottom-left.glow,
+#bottom-right.glow {
+    filter: brightness(1.8);
+    color:gold;
+    background-color: gold;
+    border: 4.5px dotted rgb(111, 21, 11);
+}
+.game-over{color:red;}.game-over-h1{color:red;}
